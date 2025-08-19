@@ -1,0 +1,107 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --second-color: #b9b9b9;
+    --primary-color: #b5afaf;
+    --black-color: #020101;
+}
+
+body{
+    background-position: center;
+    background-image: url("bg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: 'Inter', Arial, Helvetica, sans-serif;
+}
+
+a {
+    color: var(--second-color);
+    text-decoration: none;
+}
+
+a:hover {
+text-decoration: underline;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.login_container {
+    position: relative;
+    backdrop-filter: blur(25px);
+    width: 450px;
+    border: 2px solid var(--primary-color);
+    padding: 7.5em 2.5em 4em 2.5em;
+    border-radius: 15px;
+    box-shadow: 0 0 10px 2px rgba(0, 0, 0, 0.2);
+    color: var(--second-color);
+}
+
+.login_title {
+    position : absolute;
+    top: 0;
+    left: 50%;
+    display: flex;
+    transform: translateX(-50%);
+    justify-content: center;
+    align-items: center;
+    width: 140px;
+    background-color: var(--primary-color);
+    border-radius: 0 0 20px 20px;
+    height: 70px;
+}
+
+.login_title span {
+    color: var(--black-color);
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.login_title:before {
+    content: "";
+    top: 0;
+    left : -30px; 
+    position: absolute;
+    border-top-right-radius: 50%;
+    width : 30px;
+    height: 30px;
+    box-shadow: 15px 0 0 0 var(--primary-color);
+    background: transparent;
+}
+
+.login_title:after {
+    content: "";
+    top: 0;
+    right : -30px; 
+    position: absolute;
+    border-top-left-radius: 50%;
+    width : 30px;
+    height: 30px;
+    box-shadow: -15px 0 0 0 var(--primary-color);
+    background: transparent;
+}
+
+.input_wrapper {
+    position: relative;
+    flex-direction: column;
+    display: flex;
+    margin: 20px 0
+}
+
+.input_field, .input-submit {
+    font-family: 'Inter', Arial, Helvetica, sans-serif;
+    font-size: 1.1em;
+}
+
